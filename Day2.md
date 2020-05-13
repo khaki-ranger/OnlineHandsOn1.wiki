@@ -1,6 +1,6 @@
 # Create Data Model and Json parse
 
-## Refactoring
+## Refactoring of API Request
 
 * Service.swiftファイルを作成する
 * fetchHotelsメソッドを作成する
