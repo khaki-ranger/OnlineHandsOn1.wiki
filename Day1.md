@@ -16,7 +16,7 @@ HomeViewControllerクラスの初期設定をする。
 
 #### ルート画面を変更する
 
-AppDelegate.swiftを編集して、アプリの起動直後に表示される画面をHomeViewControllerに設定する
+AppDelegate.swiftを編集して、アプリの起動直後に表示される画面をHomeViewControllerに設定する。
 
 ## Create API Key
 
